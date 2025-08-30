@@ -27,9 +27,11 @@ public class ExtractOrderID {
 		}
 		if(m2.find())
 		{
+			
 			System.out.println("Find the matcher in input String for m2");
 			String order_num = m2.group(2);
 			System.out.println("The Order Id Number is: "+order_num);
+			System.out.println("Extracted the order Id");
 		}
 
 	}
