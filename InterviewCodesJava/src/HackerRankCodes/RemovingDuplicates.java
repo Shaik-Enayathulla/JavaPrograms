@@ -31,7 +31,7 @@ public class RemovingDuplicates {
 		
 		System.out.println(list);
 		System.out.println(uniquelist);
-
+		System.out.println(unique);
 	}
 
 }

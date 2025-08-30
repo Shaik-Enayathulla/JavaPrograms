@@ -23,7 +23,7 @@ public class DiamondPattren {
 			System.out.println();
 		}
 		
-		for(int k=0;k<n;k++)
+		for(int k=1;k<n;k++)
 		{
 			for(int r=0;r<=k;r++)
 			{

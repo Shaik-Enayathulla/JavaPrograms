@@ -19,5 +19,20 @@ public class StringAnagrams {
 		
 		return Arrays.equals(arr1, arr2);
 	}
+	
+	protected static int[][] MultipleMatrixs(int[][] m1,int[][] m2)
+	{
+		int r=m1.length,c=m1[0].length;
+		int[][] Multi= new int[r][c];
+		for(int i=0;i<r;i++)
+		{
+			for(int k=0;k<c;k++)
+			{
+				Multi[i][k]=m1[i][k]*m2[i][k];
+			}
+		}
+		 return Multi;
+	}
+	
 }
 
